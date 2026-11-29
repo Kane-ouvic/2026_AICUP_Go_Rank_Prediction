@@ -1,0 +1,53 @@
+{
+ "_comment": "The submitted system: members of the final pool, pooling settings, decision rule, and the values recorded during the competition that make_submission.py compares its results with.",
+ "members": [
+  "G2:A_uni",
+  "G2:B_uni",
+  "G2:D_uni",
+  "G2:hslft",
+  "A3_uni",
+  "B3_uni",
+  "D3_uni",
+  "H3",
+  "HB_uni",
+  "HJ_uni",
+  "HD_uni",
+  "H3o",
+  "H3s",
+  "baseline"
+ ],
+ "pool": {
+  "form": "log-linear: p(c) proportional to exp(sum_m w_m * log p_m(c) + b_c)",
+  "member_weights": "non-negative (L-BFGS-B)",
+  "l2": 0.001,
+  "fit": "inside each of the 3 player folds for the out-of-fold estimate; on all fit questions for the test set"
+ },
+ "decision": "class j maximising sum_i p_i * U[i][j], with U = 1 on the diagonal and exp(-1) for neighbouring classes; the class prior of the fit questions is kept",
+ "test_prior_estimate": [
+  0.117,
+  0.12,
+  0.116,
+  0.145,
+  0.041,
+  0.109,
+  0.065,
+  0.111,
+  0.088,
+  0.088
+ ],
+ "_test_prior_estimate": "class shares of the test set estimated by EM on test posteriors (2026-11-11); only used to report a test-like re-weighting of the out-of-fold score, never for the predictions",
+ "expected": {
+  "submission_sha256": "1d2ba5886a30d0b02412920087d811fe5add55355bf8f8c8335c3da58defbfb3",
+  "weights_full_fit": {
+   "A3_uni": 0.1048355928320927,
+   "HB_uni": 0.3097802544834693,
+   "HJ_uni": 0.23350956231457218,
+   "HD_uni": 0.30377493057897714,
+   "H3o": 0.004916810179654141,
+   "H3s": 0.07172818455596541
+  },
+  "out_of_fold_score": 0.763662,
+  "public_leaderboard": 0.7685244,
+  "private_leaderboard": 0.7373199
+ }
+}

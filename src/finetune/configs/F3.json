@@ -1,0 +1,16 @@
+{
+  "name": "F3",
+  "seed": 20261108,
+  "which": "model",
+  "lr": 3e-5,
+  "warmup_frac": 0.02,
+  "lr_floor_frac": 0.1,
+  "epochs": 2,
+  "eval_every_epochs": 0.5,
+  "batch_per_gpu": 256,
+  "w_opp": 0.0,
+  "weight_decay": 0.0,
+  "grad_clip": 1.0,
+  "symmetry": true,
+  "log_every": 200
+}

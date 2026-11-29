@@ -1,0 +1,20 @@
+{
+ "_comment": "Locations used by the scripts. Relative entries are taken under GO_WORK (default <repository>/work). docs/PIPELINE.md says what each entry holds and which step writes it.",
+ "train_csv": "data/training",
+ "train_csv_v11": "data/training-v1.1",
+ "tests": "data/tests",
+ "store": "store",
+ "fit_set": "fit/fit_set.npz",
+ "fit_map": "fit/fit_map.json.gz",
+ "katago_engine": "third_party/katago/katago",
+ "humansl_weights": "third_party/b18c384nbt-humanv0.bin.gz",
+ "engine_lib_dirs": [],
+ "katago_python": "third_party/KataGo-v1.15.0/python",
+ "humansl_ckpt": "third_party/b18c384nbt-humanv0.ckpt",
+ "dense_dir": "engine_features",
+ "finetune_work": "finetune",
+ "heads_round1": "heads_round1",
+ "heads_round2": "heads_round2",
+ "baseline_dir": "baseline",
+ "submissions": "submissions"
+}
