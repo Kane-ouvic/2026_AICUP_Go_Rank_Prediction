@@ -69,10 +69,6 @@ Private 比 Public 低 0.031。兩個排行榜各以 400 題計分；依系統�
 ├── configs/
 │   ├── paths.example.json        # 資料與中間產物的位置（複製成 paths.json 後修改）
 │   └── final_system.json         # 最終合併的成員、設定與競賽期間記錄的權重／雜湊值
-├── docs/
-│   ├── PIPELINE.md               # 各模組的輸入／輸出與中間檔格式
-│   ├── EXTERNAL_RESOURCES.md     # 預訓練模型、開源程式與授權
-│   └── VERIFICATION.md           # 重現性檢查的範圍與結果
 ├── images/                       # 架構圖與實驗結果圖（make_figures.py 可重新產生）
 ├── slurm/                        # Slurm 範例腳本
 └── src/
